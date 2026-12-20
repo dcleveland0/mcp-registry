@@ -1,0 +1,20 @@
+name: promptworkshop
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - prompts
+    - remote
+about:
+  title: PromptWorkshop
+  description: Turn rough tasks into scoped, testable prompts with a review step before execution.
+  icon: https://www.promptworkshop.io/branding/promptworkshop-mark.svg
+remote:
+  transport_type: streamable-http
+  url: https://www.promptworkshop.io/api/mcp/v1
+oauth:
+  - provider: promptworkshop
+    secret: promptworkshop.personal_access_token
+    env: PROMPTWORKSHOP_PERSONAL_ACCESS_TOKEN
